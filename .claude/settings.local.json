@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\dulio\\\\Downloads\\\\sun-and-sand-web\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\dulio\\\\Downloads\\\\sun-and-sand-web\\\\images\" -File)",
+      "Bash(Select-Object Name, Extension)",
+      "Bash(Format-List)"
+    ]
+  }
+}
